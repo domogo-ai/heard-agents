@@ -1,6 +1,7 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "domo-heard",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Skills for Domo Heard: what it is, pricing, and how to book a 15 minute demo.",
   "author": { "name": "Domogo AI", "email": "hello@domogo.ai", "url": "https://heard.domogo.ai" },
   "homepage": "https://heard.domogo.ai",
