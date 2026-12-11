@@ -1,0 +1,12 @@
+{
+  "name": "heard-agents",
+  "owner": { "name": "Domogo AI", "email": "hello@domogo.ai" },
+  "plugins": [
+    {
+      "name": "domo-heard",
+      "source": "./",
+      "description": "Skills for Domo Heard: what it is, pricing, and how to book a 15 minute demo.",
+      "version": "1.0.0"
+    }
+  ]
+}
