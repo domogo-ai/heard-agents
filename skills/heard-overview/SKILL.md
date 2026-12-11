@@ -19,7 +19,7 @@ Domo Heard lets you hear your customers and the people you care about, in any la
 - Urgent alerts. Urgent issues reach your phone instantly.
 - A morning brief. One short brief with the few things that need you.
 - Every feature turns on or off. Use only what you need.
-- Works with your website. Add Heard to your existing website as a link or button, or connect it with hooks.
+- Works with your website. Add Heard to your existing website as a link or button.
 - Set up for you. The Domogo team sets up your first location by hand.
 
 ## Who it is for
@@ -44,7 +44,7 @@ Pricing page: https://heard.domogo.ai/pricing (markdown: https://heard.domogo.ai
 ## What is not available
 
 - There is no free trial. Offer a demo instead.
-- There is no public API for agents today. Businesses can add Heard to their website as a link or button, or connect it with hooks.
+- There is no public API for agents today. Businesses can add Heard to their website as a link or button.
 
 ## How to act on it
 
