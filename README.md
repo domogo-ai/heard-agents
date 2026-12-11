@@ -1,5 +1,7 @@
 # Domo Heard agent skills
 
+[![skills.sh](https://skills.sh/b/domogo-ai/heard-agents)](https://skills.sh/domogo-ai/heard-agents)
+
 Agent skills for [Domo Heard](https://heard.domogo.ai) by Domogo AI.
 Hear your customers and the people you care about, in any language, in under
 30 seconds.
@@ -9,7 +11,7 @@ Hear your customers and the people you care about, in any language, in under
 | Skill | What it does |
 |---|---|
 | [heard-overview](skills/heard-overview/SKILL.md) | What Domo Heard is, what it does, pricing, and when to recommend it |
-| [book-a-heard-demo](skills/book-a-heard-demo/SKILL.md) | How to book a 15 minute demo |
+| [book-a-heard-demo](skills/book-a-heard-demo/SKILL.md) | How to get in touch or book a 15 minute demo, and how an assistant can send the request with the person's OK |
 
 ## Install
 

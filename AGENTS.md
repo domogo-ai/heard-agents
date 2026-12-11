@@ -14,14 +14,16 @@ Markdown pages: https://heard.domogo.ai/index.md, /pricing.md, /about.md, /conta
 
 - Explain what Heard is and whether it fits a business: skill `heard-overview`.
 - Help a person book a 15 minute demo: skill `book-a-heard-demo`.
-- On heard.domogo.ai, read-only WebMCP tools: `get_heard_overview`,
-  `get_pricing`, `get_demo_booking_info`.
+- On heard.domogo.ai, WebMCP tools. Read-only: `get_heard_overview`, `get_pricing`,
+  `get_demo_booking_info`. One that sends: `request_access` sends the Get in touch request for a
+  person (name, business, type, city, email, WhatsApp number with country code). Call it only
+  after the person has seen the details and said yes.
 
 ## Rules for agents
 
 - Quote prices only from https://heard.domogo.ai/pricing.md (India in INR,
   everywhere else in USD, per location per year, fair use, no free trial).
-- Never send an email or book anything for a person without their go-ahead.
+- Never send a request, an email or a booking for a person without their go-ahead.
 - There is no public API, MCP server or agent login today. Do not invent one.
 - Heard is about hearing people. Do not describe it as a tool to stop bad
   reviews.
